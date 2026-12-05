@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>GAX Privacy Policy | سياسة خصوصية GAX</title>
+<style>
+  :root {
+    --bg: #000000;
+    --panel: #09110b;
+    --line: #14341f;
+    --text: #d8ffe4;
+    --dim: #86b898;
+    --neon: #00ff66;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.75 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Arabic", Tahoma, sans-serif;
+    padding: 0 18px 80px;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  header { padding: 56px 0 28px; border-bottom: 1px solid var(--line); }
+  .mark {
+    font: 700 56px/1 ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    letter-spacing: .28em; color: var(--neon); margin: 0;
+    text-shadow: 0 0 22px rgba(0, 255, 102, .45);
+  }
+  header p { color: var(--dim); margin: 14px 0 0; }
+  nav { display: flex; gap: 12px; margin-top: 22px; flex-wrap: wrap; }
+  nav a {
+    color: var(--neon); text-decoration: none; border: 1px solid var(--line);
+    padding: 8px 18px; border-radius: 12px;
+  }
+  nav a:hover, nav a:focus-visible { border-color: var(--neon); outline: none; }
+  section.doc { padding-top: 12px; }
+  h2 {
+    font: 700 24px/1.3 ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    color: var(--neon); margin: 52px 0 6px;
+  }
+  h3 { font-size: 18px; margin: 34px 0 4px; color: var(--text); }
+  p, li { max-width: 68ch; }
+  li { margin: 6px 0; }
+  ul { padding-inline-start: 22px; }
+  .note {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 14px;
+    padding: 14px 18px; color: var(--dim); margin: 22px 0;
+  }
+  a { color: var(--neon); }
+  :focus-visible { outline: 2px solid var(--neon); outline-offset: 3px; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 70px 0 0; }
+  @media (max-width: 480px) { .mark { font-size: 44px; } body { font-size: 16px; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1 class="mark">GAX</h1>
+    <p>Privacy Policy &nbsp;|&nbsp; سياسة الخصوصية</p>
+    <p>Last updated: December 6, 2026 &nbsp;|&nbsp; آخر تحديث: 6 ديسمبر 2026</p>
+    <nav>
+      <a href="#en">English</a>
+      <a href="#ar">العربية</a>
+    </nav>
+  </header>
+
+  <!-- ===================== ENGLISH ===================== -->
+  <section class="doc" id="en" lang="en" dir="ltr">
+    <h2>Overview</h2>
+    <p>GAX is an Android app with cybersecurity and privacy tools: a password generator, link and message checkers, a network scanner, a permissions monitor, a breach checker, a photo-metadata cleaner, an encrypted image vault, a two-factor authenticator, a temporary email inbox, security news, phishing training, and support. This policy explains what data the app handles and why. The app has no ads, no advertising or analytics SDKs, and we do not sell your data.</p>
+
+    <h2>Data stored on our server</h2>
+    <p>To support accounts, announcements and support, the app keeps a small database in a private GitHub repository operated by the GAX developer. It contains:</p>
+    <ul>
+      <li><b>Account:</b> your username and a salted SHA-256 hash of your password. We never store your password in plain text.</li>
+      <li><b>Support reports and replies:</b> the text you write, its category, the time, and the reply from our team.</li>
+      <li><b>Announcements:</b> warnings, messages and ads sent by administrators to selected users.</li>
+      <li><b>Usage summary:</b> the last time you opened the app and how many times you opened each tool. It is updated about every 10 minutes while the app is open.</li>
+      <li><b>Training score:</b> your best score, number of rounds and time. Your username and best score appear on the leaderboard that other users can see.</li>
+      <li><b>Moderation records:</b> bans (with reason and duration), maintenance and forced-update states, tools disabled for your account, and an activity log of administrator actions (the latest 150 entries).</li>
+    </ul>
+
+    <h2>Data that stays on your device</h2>
+    <ul>
+      <li>Your sign-in session, so you do not need to sign in every time.</li>
+      <li>Two-factor authenticator secrets, encrypted with the Android Keystore. They are never sent anywhere.</li>
+      <li>Temporary-email credentials, usage counters, and a record of which announcements you have already seen.</li>
+      <li>Images you choose for the cleaner and the vault. They are processed on the device only. Results are saved to Pictures/GAX or Download/GAX, and vault files are encrypted with AES-256 using a password that only you know. If you forget it, we cannot recover the file.</li>
+      <li>Results of the network scanner, the permissions monitor, the device fingerprint view and the message analyzer.</li>
+    </ul>
+
+    <h2>Services the app contacts when you use a tool</h2>
+    <ul>
+      <li><b>GitHub</b> hosts our database. See the GitHub Privacy Statement.</li>
+      <li><b>Breach checker, email:</b> the email address you type is sent to XposedOrNot to check known breaches.</li>
+      <li><b>Breach checker, password:</b> the password is never sent. Only the first 5 characters of its SHA-1 hash are sent to Have I Been Pwned (Pwned Passwords range API), and the match is made on your device.</li>
+      <li><b>Temporary email:</b> mail.tm creates the inbox and delivers the messages you receive there.</li>
+      <li><b>Device fingerprint, public IP button:</b> when you press it, the app asks ipify for your public IP address.</li>
+      <li><b>Security news:</b> when you open it, the app downloads public feeds from The Hacker News, BleepingComputer and Krebs on Security. Those sites can see your IP address.</li>
+    </ul>
+    <p>These services have their own privacy policies, and we do not control them.</p>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><b>Internet, network state, Wi-Fi state:</b> for the features above and for the network scanner. The scanner only probes the local network you are connected to.</li>
+      <li><b>Query all packages:</b> so the permissions monitor can list installed apps and the sensitive permissions they hold. This is analyzed on your device and is not uploaded.</li>
+    </ul>
+    <p>The app does not access your location, contacts, microphone, camera or SMS. Photos are only read when you pick them with the system picker.</p>
+
+    <h2>How we use data</h2>
+    <p>To run accounts, show announcements, answer support reports, operate the leaderboard, apply bans and maintenance, and keep the service secure. Administrators can see the account data listed above. For support and moderation, administrators can also open a temporary, time-limited view of the app as a user.</p>
+
+    <h2>Retention</h2>
+    <ul>
+      <li>Announcements: deleted after 7 days.</li>
+      <li>Support reports: deleted after 30 days.</li>
+      <li>Activity log: latest 150 entries.</li>
+      <li>Account, usage summary and score: kept until the account is deleted.</li>
+    </ul>
+
+    <h2>Your choices and account deletion</h2>
+    <p>You can ask us to delete your account and the data tied to it by sending a support report from inside the app, or by emailing us at the address below. Uninstalling the app removes everything stored on your device.</p>
+
+    <h2>Security</h2>
+    <p>We hash passwords, encrypt secrets on the device, and use HTTPS for every network request. No system is perfectly secure, so choose a strong, unique password and keep your vault passwords safe.</p>
+
+    <h2>Children</h2>
+    <p>GAX is not directed to children under 13, and we do not knowingly collect their data.</p>
+
+    <h2>Changes</h2>
+    <p>If we change this policy we will update the date at the top of this page.</p>
+
+    <h2>Contact</h2>
+    <p>Email: <b>[PUT-YOUR-EMAIL-HERE]</b></p>
+  </section>
+
+  <hr>
+
+  <!-- ===================== ARABIC ===================== -->
+  <section class="doc" id="ar" lang="ar" dir="rtl">
+    <h2>نظرة عامة</h2>
+    <p>GAX تطبيق أندرويد يضم أدوات للأمن السيبراني والخصوصية: مولّد كلمات المرور، وفاحص الروابط والرسائل، وفاحص الشبكة، ومراقب الأذونات، وفاحص التسريبات، ومنظّف بيانات الصور، وخزنة الصور المشفرة، والمصادق الثنائي، والإيميل المؤقت، والأخبار الأمنية، وتدريب التصيّد، والدعم. توضح هذه السياسة ما البيانات التي يتعامل معها التطبيق ولماذا. التطبيق بلا إعلانات ولا أدوات تحليل أو إعلانات خارجية، ولا نبيع بياناتك.</p>
+
+    <h2>البيانات المخزنة على خادمنا</h2>
+    <p>لتشغيل الحسابات والإعلانات والدعم، يحتفظ التطبيق بقاعدة بيانات صغيرة في مستودع GitHub خاص يديره مطوّر GAX. وهي تحتوي على:</p>
+    <ul>
+      <li><b>الحساب:</b> اسم المستخدم وبصمة SHA-256 مملّحة لكلمة المرور. لا نخزّن كلمة المرور نفسها نصاً صريحاً.</li>
+      <li><b>بلاغات الدعم وردودها:</b> النص الذي تكتبه وتصنيفه ووقته ورد الفريق.</li>
+      <li><b>الإعلانات:</b> التحذيرات والرسائل والإعلانات التي يرسلها المشرفون لمستخدمين محددين.</li>
+      <li><b>ملخص الاستخدام:</b> آخر مرة فتحت فيها التطبيق وعدد مرات فتح كل أداة، ويتحدث كل 10 دقائق تقريباً أثناء فتح التطبيق.</li>
+      <li><b>نتيجة التدريب:</b> أفضل نتيجة لك وعدد الجولات ووقتها. يظهر اسمك وأفضل نتيجة في لوحة الصدارة التي يراها المستخدمون الآخرون.</li>
+      <li><b>سجلات الإدارة:</b> الحظر (مع السبب والمدة)، وحالات الصيانة والتحديث الإجباري، والأدوات المعطّلة لحسابك، وسجل بإجراءات المشرفين (آخر 150 سجلاً).</li>
+    </ul>
+
+    <h2>البيانات التي تبقى على جهازك</h2>
+    <ul>
+      <li>جلسة الدخول، حتى لا تحتاج لتسجيل الدخول كل مرة.</li>
+      <li>مفاتيح المصادق الثنائي، وهي مشفّرة بواسطة Android Keystore ولا تُرسل لأي جهة.</li>
+      <li>بيانات الإيميل المؤقت، وعدّادات الاستخدام، وسجل الإعلانات التي شاهدتها.</li>
+      <li>الصور التي تختارها للمنظّف والخزنة، وتُعالج على الجهاز فقط. تُحفظ النتائج في Pictures/GAX أو Download/GAX، وملفات الخزنة مشفّرة بـ AES-256 بكلمة مرور لا يعرفها غيرك، وإن نسيتها فلا يمكننا استرجاع الملف.</li>
+      <li>نتائج فاحص الشبكة ومراقب الأذونات وبصمة الجهاز ومحلل الرسائل.</li>
+    </ul>
+
+    <h2>خدمات يتصل بها التطبيق عند استخدام أداة</h2>
+    <ul>
+      <li><b>GitHub</b> يستضيف قاعدة بياناتنا، وتسري عليه سياسة خصوصية GitHub.</li>
+      <li><b>فاحص التسريبات (البريد):</b> يُرسل البريد الذي تكتبه إلى XposedOrNot للتحقق من التسريبات المعروفة.</li>
+      <li><b>فاحص التسريبات (كلمة المرور):</b> لا تُرسل كلمة المرور أبداً. يُرسل فقط أول 5 رموز من بصمتها SHA-1 إلى Have I Been Pwned، وتتم المطابقة على جهازك.</li>
+      <li><b>الإيميل المؤقت:</b> تنشئ خدمة mail.tm الصندوق وتوصل إليه الرسائل.</li>
+      <li><b>بصمة الجهاز (زر IP العام):</b> عند الضغط عليه يطلب التطبيق عنوانك العام من خدمة ipify.</li>
+      <li><b>الأخبار الأمنية:</b> عند فتحها ينزّل التطبيق خلاصات عامة من The Hacker News وBleepingComputer وKrebs on Security، ويستطيع كل موقع منها رؤية عنوان IP الخاص بك.</li>
+    </ul>
+    <p>لهذه الخدمات سياسات خصوصية خاصة بها، ولا نتحكم فيها.</p>
+
+    <h2>الأذونات</h2>
+    <ul>
+      <li><b>الإنترنت وحالة الشبكة وحالة الواي فاي:</b> للميزات أعلاه ولفاحص الشبكة. ويفحص الفاحص الشبكة المحلية المتصل بها فقط.</li>
+      <li><b>الاطلاع على كل التطبيقات (Query all packages):</b> ليعرض مراقب الأذونات التطبيقات المثبتة وصلاحياتها الحساسة. يُحلَّل ذلك على جهازك ولا يُرفع.</li>
+    </ul>
+    <p>لا يصل التطبيق إلى موقعك أو جهات اتصالك أو الميكروفون أو الكاميرا أو الرسائل النصية. ولا تُقرأ الصور إلا عندما تختارها أنت من منتقي الملفات.</p>
+
+    <h2>كيف نستخدم البيانات</h2>
+    <p>لتشغيل الحسابات، وعرض الإعلانات، والرد على بلاغات الدعم، وتشغيل لوحة الصدارة، وتطبيق الحظر والصيانة، وحماية الخدمة. يستطيع المشرفون الاطلاع على بيانات الحساب المذكورة أعلاه، وقد يفتحون لأغراض الدعم والإشراف عرضاً مؤقتاً محدود المدة للتطبيق كما يراه المستخدم.</p>
+
+    <h2>مدة الاحتفاظ</h2>
+    <ul>
+      <li>الإعلانات: تُحذف بعد 7 أيام.</li>
+      <li>بلاغات الدعم: تُحذف بعد 30 يوماً.</li>
+      <li>سجل الإجراءات: آخر 150 سجلاً.</li>
+      <li>الحساب وملخص الاستخدام والنتيجة: تبقى حتى حذف الحساب.</li>
+    </ul>
+
+    <h2>خياراتك وحذف الحساب</h2>
+    <p>يمكنك طلب حذف حسابك والبيانات المرتبطة به بإرسال بلاغ من داخل التطبيق أو بمراسلتنا على البريد أدناه. وبحذف التطبيق من جهازك تُمسح كل البيانات المخزنة عليه.</p>
+
+    <h2>الأمان</h2>
+    <p>نخزّن كلمات المرور كبصمات، ونشفّر الأسرار على الجهاز، ونستخدم HTTPS في كل طلبات الشبكة. لا يوجد نظام آمن تماماً، فاختر كلمة مرور قوية وفريدة واحفظ كلمات مرور الخزنة جيداً.</p>
+
+    <h2>الأطفال</h2>
+    <p>GAX غير موجّه للأطفال دون 13 عاماً، ولا نجمع بياناتهم عن علم.</p>
+
+    <h2>التعديلات</h2>
+    <p>إذا عدّلنا هذه السياسة فسنحدّث التاريخ في أعلى هذه الصفحة.</p>
+
+    <h2>التواصل</h2>
+    <p>البريد الإلكتروني: <b dir="ltr">[PUT-YOUR-EMAIL-HERE]</b></p>
+  </section>
+</main>
+</body>
+</html>
